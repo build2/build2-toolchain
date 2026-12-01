@@ -5440,6 +5440,20 @@ patches and their provenance. The only patches that can be excused from this
 requirement would be bug fixes (but not features) that have already been
 applied to the upstream repository but hasn't been released yet.
 
+\h2#faq-package-same-project|Can packages from different repositories belong
+to same project?|
+
+While normally packages from the same \c{git} repository belong to the same
+project (\c{project} manifest value), packages from different (upstream)
+repositories can also belong to the same project provided they are all
+controlled by the same entity (say, they are under the same GitHub
+organization). If the repositories are controlled by different entities, then
+it is better to use different project names (the notion of \"project\" assumes
+that the participants are at least aware of each other). In this case you may
+use topics (\c{topics} manifest value) to \"tag\" packages as relating to a
+certain technology, etc.
+
+
 \h#faq-publish|Publishing FAQ|
 
 \h2#faq-publish-alpha|Why is my package in \c{alpha} rather than \c{stable}?|
